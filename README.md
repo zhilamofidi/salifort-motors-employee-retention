@@ -8,6 +8,14 @@ Google Advanced Data Analytics Professional Certificate capstone — fictional c
 
 [View the original Python notebook](notebooks/salifort_motors_employee_retention.ipynb) · [Explore the interactive Tableau dashboard](https://public.tableau.com/app/profile/zhila.mofidi/viz/SalifortMotorsEmployeeTurnoverRetentionAnalysis/Dashboard1)
 
+
+
+## Interactive Tableau Dashboard
+
+[![Salifort Motors HR Analytics Dashboard](salifort-dashboard.webp)](https://public.tableau.com/app/profile/zhila.mofidi/viz/SalifortMotorsEmployeeTurnoverRetentionAnalysis/Dashboard1)
+
+Click the dashboard to explore the interactive visualization in Tableau Public.
+
 ## Data at a glance
 
 | Raw records | Records after removing exact duplicates | Left | Stayed |
