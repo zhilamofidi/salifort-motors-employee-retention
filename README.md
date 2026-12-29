@@ -6,6 +6,9 @@
 
 Google Advanced Data Analytics Professional Certificate capstone — fictional company case study.
 
+
+After completing the original Google capstone, I decided to explore the data further to gain a deeper understanding of employee turnover. I expanded the workforce analysis, examined additional retention patterns, evaluated the predictive model in greater detail, and developed an interactive Tableau dashboard to communicate the findings to HR stakeholders.
+ 
 [View the original Python notebook](notebooks/salifort_motors_employee_retention.ipynb) · [Explore the interactive Tableau dashboard](https://public.tableau.com/app/profile/zhila.mofidi/viz/SalifortMotorsEmployeeTurnoverRetentionAnalysis/Dashboard1)
 
 
