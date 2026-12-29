@@ -40,7 +40,7 @@ These are proportions in the cleaned dataset, not annual turnover rates. The dat
 
 Employees who stayed had a mean satisfaction score of 0.667, compared with 0.440 for those who left. Turnover was also associated with workload: all 98 records in the 300–319 monthly hours group were employees who left. These patterns suggest where HR could investigate; they do not establish which factors caused employees to leave.
 
-![Turnover by satisfaction group](charts/retention-summary.svg)
+
 
 ## Logistic regression
 
@@ -78,4 +78,4 @@ Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · Jupyter No
 
 The source dataset is in [data/HR_capstone_dataset.csv](data/HR_capstone_dataset.csv). The original notebook contains saved outputs. To run it locally, adjust the CSV path to `../data/HR_capstone_dataset.csv` when running from the notebooks folder. Some exploratory cells reference training variables before the split; those cells require correction before a fresh run. The reported classification metrics come from the saved confusion matrix, not a new model run.
 
-**December 2026 portfolio review:** AI assistance was used to verify descriptive counts from the supplied CSV, calculate model metrics from the saved test results, and update the project summary. The original notebook and analytical results were preserved.
+**December 2026 portfolio update:** The original analysis was completed as part of my Google Advanced Data Analytics capstone. AI assistance was used during the portfolio update to cross-check results, calculate evaluation metrics from existing model outputs, and improve documentation. The original notebook and analysis remain unchanged.
